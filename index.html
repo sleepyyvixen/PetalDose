@@ -152,6 +152,6 @@ function exportData(){let blob=new Blob([JSON.stringify(db,null,2)],{type:'appli
 function render(){nav();document.getElementById('root').innerHTML=({home,doses,vials,stock,more,settings,schedules,calc,history,weight}[page])();if(page==='schedules')freqFields();if(page==='calc')updateCalc();let t=document.getElementById('v142-toast');if(t)t.hidden=true}render();
 </script><script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=15-0-history-manual-schedule-cleanup-20261130', {scope:'./'}).catch(e=>console.warn('Offline setup unavailable',e)));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=15-1-multi-date-history-20261130', {scope:'./'}).catch(e=>console.warn('Offline setup unavailable',e)));
 }
 </script><div id="v142-toast" class="v142-toast" role="status" hidden></div></body></html>
